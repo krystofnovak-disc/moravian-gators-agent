@@ -4067,6 +4067,34 @@
           "round_ratings": []
         }
       ]
+    },
+    {
+      "name": "Turnaj dvojic s Jakubem Semerádem",
+      "date": "2026-11-28",
+      "url_idg": "https://ceskydiscgolf.cz/idg/turnaje/d2022f93-9e11-4a10-88fd-25e2b88d7d69",
+      "url_pdga": null,
+      "tier": "local",
+      "source": "idiscgolf",
+      "results": [
+        {
+          "player_name": "Jakub Semerád",
+          "cadg": 2286,
+          "pdga": 91925,
+          "division": "MPO",
+          "place": 5,
+          "score": "-14",
+          "round_ratings": []
+        },
+        {
+          "player_name": "Nicolas Turina",
+          "cadg": 8471,
+          "pdga": 323634,
+          "division": "MPO",
+          "place": 13,
+          "score": "-9",
+          "round_ratings": []
+        }
+      ]
     }
   ],
   "ratings": {
