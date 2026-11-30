@@ -9866,6 +9866,34 @@
           "round_ratings": []
         }
       ]
+    },
+    {
+      "name": "Podzimní turnaj Olomouc",
+      "date": "2026-11-28",
+      "url_idg": "https://ceskydiscgolf.cz/idg/turnaje/a162ff9f-cd5b-4e21-b9ca-0371097f482f",
+      "url_pdga": null,
+      "tier": "local",
+      "source": "idiscgolf",
+      "results": [
+        {
+          "player_name": "Kristián Kvita",
+          "cadg": 3685,
+          "pdga": 116574,
+          "division": "MPO",
+          "place": 2,
+          "score": "+11",
+          "round_ratings": []
+        },
+        {
+          "player_name": "Lukáš Zacpal",
+          "cadg": 8321,
+          "pdga": 303287,
+          "division": "MJ18",
+          "place": 1,
+          "score": "+13",
+          "round_ratings": []
+        }
+      ]
     }
   ],
   "ratings": {
